@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yash Hiwarale Graphics | Premium Branding, UI/UX & 3D Design Studio</title>
+  <meta name="description" content="Explore the design portfolio of Yash Hiwarale Graphics. Specialized in futuristic brand identity, high-fidelity UI/UX design, 3D graphics, and packaging design.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container">
+      <a href="#home" class="logo">
+        <span>YH</span> GRAPHICS
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#sandbox">Brand Sandbox</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme" style="background: none; border: none; cursor: pointer; font-size: 1.1rem; color: var(--text-secondary); transition: var(--transition-fast); padding: 0.5rem; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-sun"></i>
+          </button>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="hero-badge">
+              <i class="fas fa-bolt"></i> Design Innovation
+            </div>
+            <h1 class="hero-title">
+              We Craft <br>
+              <span class="highlight" id="typing-target">Visual Identities</span>
+            </h1>
+            <p class="hero-description">
+              Elevating digital experiences through futuristic brand assets, cutting-edge UI layouts, and immersive 3D packaging concepts.
+            </p>
+            <div class="hero-cta">
+              <a href="#portfolio" class="btn btn-primary">
+                View Work <i class="fas fa-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                Get In Touch
+              </a>
+            </div>
+          </div>
+          <div class="hero-visual reveal reveal-delay-2">
+            <div class="hero-circle-deco"></div>
+            <div class="hero-image-wrapper">
+              <img src="assets/hero.png" alt="Yash Hiwarale Graphics 3D Artwork">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Selected Projects</span>
+          <h2 class="section-title">Design Showcase</h2>
+        </div>
+
+        <!-- Filter Tab Buttons -->
+        <div class="portfolio-filters reveal reveal-delay-1">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+          <button class="filter-btn" data-filter="3d">3D & Packaging</button>
+        </div>
+
+        <!-- Portfolio Items Grid -->
+        <div class="portfolio-grid reveal reveal-delay-2">
+          
+          <!-- Project 1 -->
+          <article class="portfolio-item glass-card" data-category="branding">
+            <div class="portfolio-img-container">
+              <img src="assets/branding.png" alt="Omni Brand Strategy">
+              <div class="portfolio-overlay">
+                <span class="portfolio-tag">Branding</span>
+                <h3 class="portfolio-item-title">Omni Brand Strategy</h3>
+                <p class="portfolio-item-desc">Premium brand guidelines, geometric icon grids, and print mockup templates.</p>
+                <a href="#" class="portfolio-link open-lightbox" data-project="branding">
+                  View Project <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="portfolio-item glass-card" data-category="uiux">
+            <div class="portfolio-img-container">
+              <img src="assets/uiux.png" alt="Nova Fintech Dashboard">
+              <div class="portfolio-overlay">
+                <span class="portfolio-tag">UI/UX Design</span>
+                <h3 class="portfolio-item-title">Nova Fintech Dashboard</h3>
+                <p class="portfolio-item-desc">Advanced data visualization screens, glassmorphic card grids, and mobile charts.</p>
+                <a href="#" class="portfolio-link open-lightbox" data-project="uiux">
+                  View Project <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-item glass-card" data-category="3d">
+            <div class="portfolio-img-container">
+              <img src="assets/packaging.png" alt="Aero Energy Drink">
+              <div class="portfolio-overlay">
+                <span class="portfolio-tag">3D & Packaging</span>
+                <h3 class="portfolio-item-title">Aero Energy Drink</h3>
+                <p class="portfolio-item-desc">3D beverage can concept packaging design and hyper-realistic product renders.</p>
+                <a href="#" class="portfolio-link open-lightbox" data-project="packaging">
+                  View Project <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Sandbox Section -->
+    <section id="sandbox" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Interactive App</span>
+          <h2 class="section-title">Brand Sandbox</h2>
+        </div>
+
+        <div class="glass-card sandbox-card reveal reveal-delay-2">
+          
+          <!-- Control Panel -->
+          <div class="sandbox-controls">
+            <div class="control-group">
+              <label class="control-label">Select Brand Archetype</label>
+              <div class="sandbox-tabs">
+                <button class="tab-btn active" data-theme="cyber">Cyberpunk</button>
+                <button class="tab-btn" data-theme="minimalist">Minimalist</button>
+                <button class="tab-btn" data-theme="luxury">Luxury</button>
+                <button class="tab-btn" data-theme="playful">Playful</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Visual Palette Preset</label>
+              <div class="palette-picker">
+                <!-- Cyber -->
+                <div class="palette-option active" data-palette="cyber">
+                  <div class="palette-colors">
+                    <div class="palette-color" style="background-color: #00f3ff"></div>
+                    <div class="palette-color" style="background-color: #a020f0"></div>
+                  </div>
+                  <span class="palette-name">Neon Edge</span>
+                </div>
+                <!-- Minimalist -->
+                <div class="palette-option" data-palette="minimalist">
+                  <div class="palette-colors">
+                    <div class="palette-color" style="background-color: #1d1d1f"></div>
+                    <div class="palette-color" style="background-color: #86868b"></div>
+                  </div>
+                  <span class="palette-name">Mono</span>
+                </div>
+                <!-- Luxury -->
+                <div class="palette-option" data-palette="luxury">
+                  <div class="palette-colors">
+                    <div class="palette-color" style="background-color: #d4af37"></div>
+                    <div class="palette-color" style="background-color: #0f0e0c"></div>
+                  </div>
+                  <span class="palette-name">Aurelia</span>
+                </div>
+                <!-- Playful -->
+                <div class="palette-option" data-palette="playful">
+                  <div class="palette-colors">
+                    <div class="palette-color" style="background-color: #ff5e36"></div>
+                    <div class="palette-color" style="background-color: #ffbe0b"></div>
+                  </div>
+                  <span class="palette-name">Citrus</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">
+                Logo Type Size <span class="value" id="logo-size-val">19px</span>
+              </label>
+              <input type="range" id="logo-size-slider" min="14" max="32" value="19" step="1">
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Brand Tagline</label>
+              <input type="text" id="tagline-input" class="form-input" placeholder="Type custom tagline..." style="background: rgba(0,0,0,0.2); border: 1px solid var(--border-glass); border-radius: var(--radius-sm); padding: 0.75rem 1rem;">
+            </div>
+          </div>
+
+          <!-- Sandbox Live Preview -->
+          <div class="sandbox-preview-container">
+            <div class="sandbox-preview" id="sandbox-preview">
+              <div class="preview-glow-grid"></div>
+              
+              <!-- Brand Header -->
+              <div class="preview-brand-header">
+                <div class="preview-logo" id="preview-logo">
+                  <i class="fas fa-bolt"></i> NEXUS.SYS
+                </div>
+                <div class="preview-nav">
+                  <div class="preview-nav-item"></div>
+                  <div class="preview-nav-item"></div>
+                  <div class="preview-nav-item"></div>
+                </div>
+              </div>
+
+              <!-- Brand Hero -->
+              <div class="preview-hero">
+                <div class="preview-tagline" id="preview-tagline">BUILDING THE FUTURE</div>
+                <p class="preview-desc" id="preview-desc">
+                  An edge-cutting tech brand pushing limits in neural computation and futuristic design interfaces.
+                </p>
+              </div>
+
+              <!-- Brand Footer -->
+              <div class="preview-footer">
+                <button class="preview-btn" id="preview-btn">Launch App</button>
+                <div class="preview-dots">
+                  <div class="preview-dot"></div>
+                  <div class="preview-dot"></div>
+                  <div class="preview-dot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Our Method</span>
+          <h2 class="section-title">The Creative Path</h2>
+        </div>
+
+        <div class="process-timeline reveal reveal-delay-2">
+          
+          <!-- Step 1 -->
+          <div class="process-step">
+            <div class="process-node">
+              <div class="process-number">01</div>
+              <i class="fas fa-search-dollar"></i>
+            </div>
+            <h3 class="process-step-title">1. Discovery</h3>
+            <p class="process-step-desc">Analyzing target demographics, client values, and creating detailed moodboards.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="process-step">
+            <div class="process-node">
+              <div class="process-number">02</div>
+              <i class="fas fa-pencil-ruler"></i>
+            </div>
+            <h3 class="process-step-title">2. Concept</h3>
+            <p class="process-step-desc">Sketching layouts, generating vector wireframes, and defining font architectures.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="process-step">
+            <div class="process-node">
+              <div class="process-number">03</div>
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3 class="process-step-title">3. Design</h3>
+            <p class="process-step-desc">Generating high-fidelity 3D mockups and polishing visual layouts.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="process-step">
+            <div class="process-node">
+              <div class="process-number">04</div>
+              <i class="fas fa-paper-plane"></i>
+            </div>
+            <h3 class="process-step-title">4. Delivery</h3>
+            <p class="process-step-desc">Packaging all assets, documentation, color files, and production-ready exports.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <h2 class="contact-title">Let's Create <br><span>Something Epic</span></h2>
+            <p class="contact-desc">
+              Have a branding, web layout, or 3D visual project you want to take to the next level? Get in touch and let's make it real.
+            </p>
+            <div class="contact-details">
+              <!-- Item 1 -->
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <h4 class="contact-item-title">General Inquiries</h4>
+                  <p class="contact-item-value">piyushhiwarale31@gmail.com</p>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <h4 class="contact-item-title">Call / Telegram</h4>
+                  <p class="contact-item-value">+91 89990 48116</p>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <h4 class="contact-item-title">Location</h4>
+                  <p class="contact-item-value">CCIT Computer Education, Mahan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="glass-card contact-form-card reveal reveal-delay-2">
+            <form id="contact-form" novalidate>
+              
+              <div class="form-group">
+                <input type="text" id="name" class="form-input" required>
+                <label for="name" class="form-label">Your Name</label>
+              </div>
+
+              <div class="form-group">
+                <input type="email" id="email" class="form-input" required>
+                <label for="email" class="form-label">Email Address</label>
+              </div>
+
+              <div class="form-group">
+                <label for="service-type" style="display: block; color: var(--text-muted); font-size: 0.8rem; margin-bottom: 0.5rem; text-transform: uppercase;">Project Category</label>
+                <select id="service-type" class="form-input" style="background: #12121a; border: 1px solid var(--border-glass); border-radius: var(--radius-sm); padding: 0.75rem 1rem; color: var(--text-primary);">
+                  <option value="brand">Brand Identity / Logo</option>
+                  <option value="uiux">UI/UX Design</option>
+                  <option value="3d">3D Rendering / Packaging</option>
+                  <option value="other">Other Creative Work</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <textarea id="message" class="form-input" required></textarea>
+                <label for="message" class="form-label">Project Brief & Details</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Transmit Message <i class="fas fa-paper-plane"></i>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo"><span>YH</span> GRAPHICS</div>
+          <p class="footer-desc">
+            Bespoke design experiences built with precision, speed, and creative innovation.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="#portfolio">Brand Identity Design</a></li>
+            <li><a href="#portfolio">UI/UX Wireframing</a></li>
+            <li><a href="#portfolio">3D Asset Rendering</a></li>
+            <li><a href="#portfolio">Packaging Design</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Studio</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#sandbox">Style Sandbox</a></li>
+            <li><a href="#process">Creative Process</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Yash Hiwarale Graphics. All rights reserved.</p>
+        <p>Designed and Built by Antigravity</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal Detail Overlay -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Project Viewer">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="Project image">
+      </div>
+      <div class="lightbox-info">
+        <span class="lightbox-category" id="lightbox-category">Branding</span>
+        <h2 class="lightbox-title" id="lightbox-title">Project Title</h2>
+        <p class="lightbox-desc" id="lightbox-desc">
+          Detailed description of the project goes here. Explaining client goals, solutions designed, and software utilized.
+        </p>
+        <ul class="lightbox-details">
+          <li>
+            <span class="label">Client:</span>
+            <span class="value" id="lightbox-client">Client Name</span>
+          </li>
+          <li>
+            <span class="label">Completed:</span>
+            <span class="value" id="lightbox-date">Oct 2025</span>
+          </li>
+          <li>
+            <span class="label">Role:</span>
+            <span class="value" id="lightbox-role">Lead Designer</span>
+          </li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" id="lightbox-cta" style="margin-top: 1rem;">
+          Inquire Similar Design <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simulated Toast Success -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <div id="toast-msg">Transmission Received!</div>
+  </div>
+
+  <!-- Javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
